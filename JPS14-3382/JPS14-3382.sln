@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JPS14-3382", "JPS14-3382\JPS14-3382.csproj", "{300A08B9-3F23-4CAE-B237-6FB1707AF0BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mibiblioteca", "Mibiblioteca\Mibiblioteca.csproj", "{2208F620-780F-4907-AABA-F2608E10D382}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{300A08B9-3F23-4CAE-B237-6FB1707AF0BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{300A08B9-3F23-4CAE-B237-6FB1707AF0BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{300A08B9-3F23-4CAE-B237-6FB1707AF0BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{300A08B9-3F23-4CAE-B237-6FB1707AF0BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2208F620-780F-4907-AABA-F2608E10D382}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2208F620-780F-4907-AABA-F2608E10D382}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2208F620-780F-4907-AABA-F2608E10D382}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2208F620-780F-4907-AABA-F2608E10D382}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8F2F1C08-C418-47A2-8868-00B566D8D3B2}
+	EndGlobalSection
+EndGlobal

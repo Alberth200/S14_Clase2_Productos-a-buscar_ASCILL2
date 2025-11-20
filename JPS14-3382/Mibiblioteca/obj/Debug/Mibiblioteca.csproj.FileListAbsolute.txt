@@ -1,0 +1,12 @@
+C:\Users\UCLAB400\Documents\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.csproj.AssemblyReference.cache
+C:\Users\UCLAB400\Documents\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB400\Documents\JPS14-3382\Mibiblioteca\bin\Debug\Mibiblioteca.dll
+C:\Users\UCLAB400\Documents\JPS14-3382\Mibiblioteca\bin\Debug\Mibiblioteca.pdb
+C:\Users\UCLAB400\Documents\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.dll
+C:\Users\UCLAB400\Documents\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.pdb
+C:\Users\UCLAB103\Downloads\JPS14-3382\JPS14-3382\Mibiblioteca\bin\Debug\Mibiblioteca.dll
+C:\Users\UCLAB103\Downloads\JPS14-3382\JPS14-3382\Mibiblioteca\bin\Debug\Mibiblioteca.pdb
+C:\Users\UCLAB103\Downloads\JPS14-3382\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.csproj.AssemblyReference.cache
+C:\Users\UCLAB103\Downloads\JPS14-3382\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB103\Downloads\JPS14-3382\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.dll
+C:\Users\UCLAB103\Downloads\JPS14-3382\JPS14-3382\Mibiblioteca\obj\Debug\Mibiblioteca.pdb
